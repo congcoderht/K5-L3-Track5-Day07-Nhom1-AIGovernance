@@ -10,8 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | congcoderht | | | **Lab A** · chủ trì rà 4 nguồn, ghi căn cứ và điều kiện lọc đã thống nhất vào `quyet-dinh-nguon.csv`. **Lab B** · chủ trì `risk-register.csv` (ít nhất 8 rủi ro). **Capstone** · tổng hợp mục Quản trị AI của Charter, đối chiếu vòng đời và sổ rủi ro. |
+| 2 | thangdktd | | | **Lab A** · phân tích biến đại diện và ghi quyết định của nhóm cho 15 cột trong `quyet-dinh-thuoc-tinh.csv`. **Lab B** · phụ trách 14 phản hồi trong `khao-sat-phan-loai.csv`, cập nhật shadow AI và mức rủi ro theo luật trong `danh-muc-ai.csv`. **Capstone** · tổng hợp số liệu danh mục và lý do ưu tiên quản trị để đưa vào Charter. |
+| 3 | vox304 | | | **Lab A** · chạy script và đối chiếu số liệu, tổng hợp 7 mục `datasheet.md`, ghi kết luận đã thống nhất và cập nhật Y5–Y6 trong `yeu-cau-kiem-duoc.csv`. **Lab B** · bàn giao số liệu DriverFast cho sổ rủi ro, tổng hợp ghi chép trong `lab-7.md` và chạy kiểm tra cuối. **Capstone** · chuẩn bị phần quy tắc duyệt datasheet và yêu cầu kiểm được để đưa vào Charter. |
 
 ## Vai trong ba chu trình và Lab 7
 
@@ -19,10 +20,16 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · vòng đời AI | | | |
-| Chu trình 2 · rủi ro AI | | | |
-| Chu trình 3 · yêu cầu kiểm được | | | |
-| Lab 7 | | | |
+| Chu trình 1 · vòng đời AI | congcoderht | thangdktd | vox304 |
+| Chu trình 2 · rủi ro AI | thangdktd | vox304 | congcoderht |
+| Chu trình 3 · yêu cầu kiểm được | vox304 | congcoderht | thangdktd |
+| Lab 7 | congcoderht | thangdktd | vox304 |
+
+## Bàn giao và tự kiểm
+
+- **Lab A.** Cả nhóm chốt quyết định về nguồn, thuộc tính và kết luận DriverFast. congcoderht báo khi quyết định nguồn đã được ghi để vox304 chạy lại script. thangdktd dùng báo cáo sau lọc để rà biến đại diện và chuyển kết quả cho vox304 viết datasheet.
+- **Lab B.** thangdktd bàn giao mã hệ thống và danh mục đã cập nhật, vox304 bàn giao số liệu từ `ket-qua/so-lieu-datasheet.md` để congcoderht hoàn thiện sổ rủi ro. Cả nhóm rà bằng chứng, kiểm soát và chức danh chịu trách nhiệm trước khi chốt.
+- **Nộp bài.** vox304 chạy `python3 -m labkit` ở mốc Lab 7 và `python3 -m labkit --capstone` sau khi ráp Charter. congcoderht tổng hợp kết quả trên nhánh `main` của fork nhóm, gồm cả báo cáo số liệu. Mỗi thành viên nộp link fork trên LMS, tự ghi mục INDIVIDUAL và làm phần cá nhân theo handout 19.
 
 ## INDIVIDUAL
 
