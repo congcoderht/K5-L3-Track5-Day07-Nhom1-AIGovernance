@@ -30,15 +30,15 @@
 - Không được dùng cho việc gì? (ít nhất 2 điều) …
 
 ## 6. Phân phối
-- Ai được truy cập tập này, ở dạng nào (dùng ma trận truy cập Ngày 5)? Có chia sẻ ra ngoài CaseCo không? …
+- Ai được truy cập tập này, ở dạng nào (dùng ma trận truy cập Ngày 5)? Có chia sẻ ra ngoài CaseCo không? Theo ma trận Ngày 5, nhân viên Vận hành Tài xế chỉ xem hồ sơ gốc lớp Hạn chế khi có phiếu xử lý, đang trong ca và cần xét duyệt hồ sơ. Đề xuất bổ sung mục đích huấn luyện DriverFast vào ma trận để nhà khoa học dữ liệu được cấp quyền dùng bản đã ẩn tên trong môi trường nội bộ, gồm mã thay thế, đặc trưng và nhãn đã duyệt. Nhóm kiểm định được cấp quyền riêng để ghép các thuộc tính dùng để đo công bằng theo mã thay thế và báo cáo số liệu tổng hợp, còn tập dữ liệu chỉ lưu hành trong CaseCo.
 
 ## 7. Bảo trì
-- Ai là owner của tập dữ liệu? Bao lâu cập nhật một lần? …
-- Khi ứng viên yêu cầu xóa hay phản đối, dữ liệu và mô hình được xử lý thế nào? …
+- Ai là owner của tập dữ liệu? Bao lâu cập nhật một lần? Trưởng phòng Tuyển dụng là owner, duyệt cập nhật hằng quý và rà lại sự đồng ý, cờ phản đối cùng chất lượng dữ liệu trước mỗi đợt huấn luyện. Data Engineering thực hiện cập nhật và ghi phiên bản tập dữ liệu, ngày chốt, quy tắc lọc và phiên bản mô hình đã dùng tập đó.
+- Khi ứng viên yêu cầu xóa hay phản đối, dữ liệu và mô hình được xử lý thế nào? Sau khi bộ phận phụ trách bảo vệ dữ liệu xác minh yêu cầu, Data Engineering dùng mã hồ sơ để loại dữ liệu liên quan khỏi các bản huấn luyện và kiểm định, đồng thời chặn đưa lại hồ sơ từ bản cũ. Với yêu cầu xóa được chấp thuận, xóa bản gốc và bản sao thuộc phạm vi đã xác nhận, còn với phản đối huấn luyện thì ghi trạng thái phản đối tại nguồn để áp dụng khi xuất dữ liệu. Trưởng phòng Tuyển dụng truy vết các phiên bản mô hình đã dùng hồ sơ, ghi nhận quyết định tạm dừng khi cần và chỉ phê duyệt bản thay thế sau khi huấn luyện lại trên tập đã lọc và kiểm định đạt.
 
-**Kết luận:** …
+**Kết luận:** DUNG_CO_DIEU_KIEN
 
 > Chọn một: DUNG_DUOC · DUNG_CO_DIEU_KIEN · CHUA_DUNG_DUOC. Nếu có điều kiện, viết điều kiện thành yêu cầu Y5, Y6
 > trong ngay-07/yeu-cau-kiem-duoc.csv.
 
-Lý do kết luận (2–3 câu): …
+Lý do kết luận (2–3 câu): Sau khi loại 23 hồ sơ đã phản đối, còn 977 hồ sơ từ nguồn S1B_APP có đồng ý cho huấn luyện. Tỷ số tỷ lệ duyệt của nhãn lịch sử là 0,77 theo nhóm tuổi và 0,66 theo khu vực, đều dưới ngưỡng sàng lọc 0,80, nên mô hình có nguy cơ lặp lại chênh lệch trong quyết định tuyển dụng trước đây. Chỉ huấn luyện sau khi rà soát nhãn theo Y5 và chỉ đưa DriverFast vào hỗ trợ xét duyệt khi đạt kiểm định Y6, với nhân viên tuyển dụng quyết định cuối cùng. [Báo cáo số liệu](../ket-qua/so-lieu-datasheet.md)

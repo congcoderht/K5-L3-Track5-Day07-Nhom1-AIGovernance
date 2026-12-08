@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 07
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo datasheet của chúng tôi**
+- **Tên nhóm**: Nhóm 1
+- **Lớp**: L3 - Track5
+- **Nhóm đọc chéo datasheet của chúng tôi**: Tự kiểm
 
 ## Thành viên
 
@@ -10,9 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | congcoderht | | | **Lab A** · chủ trì rà 4 nguồn, ghi căn cứ và điều kiện lọc đã thống nhất vào `quyet-dinh-nguon.csv`. **Lab B** · chủ trì `risk-register.csv` (ít nhất 8 rủi ro). **Capstone** · tổng hợp mục Quản trị AI của Charter, đối chiếu vòng đời và sổ rủi ro. |
-| 2 | thangdktd | | | **Lab A** · phân tích biến đại diện và ghi quyết định của nhóm cho 15 cột trong `quyet-dinh-thuoc-tinh.csv`. **Lab B** · phụ trách 14 phản hồi trong `khao-sat-phan-loai.csv`, cập nhật shadow AI và mức rủi ro theo luật trong `danh-muc-ai.csv`. **Capstone** · tổng hợp số liệu danh mục và lý do ưu tiên quản trị để đưa vào Charter. |
-| 3 | vox304 | | | **Lab A** · chạy script và đối chiếu số liệu, tổng hợp 7 mục `datasheet.md`, ghi kết luận đã thống nhất và cập nhật Y5–Y6 trong `yeu-cau-kiem-duoc.csv`. **Lab B** · bàn giao số liệu DriverFast cho sổ rủi ro, tổng hợp ghi chép trong `lab-7.md` và chạy kiểm tra cuối. **Capstone** · chuẩn bị phần quy tắc duyệt datasheet và yêu cầu kiểm được để đưa vào Charter. |
+| 1 | congcoderht | Trương Việt Công | 2A202603585 | **Lab A** · chủ trì rà 4 nguồn, ghi căn cứ và điều kiện lọc đã thống nhất vào `quyet-dinh-nguon.csv`. **Lab B** · chủ trì `risk-register.csv` (ít nhất 8 rủi ro). **Capstone** · tổng hợp mục Quản trị AI của Charter, đối chiếu vòng đời và sổ rủi ro. |
+| 2 | thangdktd | Nguyễn Hồng Thắng |  | **Lab A** · phân tích biến đại diện và ghi quyết định của nhóm cho 15 cột trong `quyet-dinh-thuoc-tinh.csv`. **Lab B** · phụ trách 14 phản hồi trong `khao-sat-phan-loai.csv`, cập nhật shadow AI và mức rủi ro theo luật trong `danh-muc-ai.csv`. **Capstone** · tổng hợp số liệu danh mục và lý do ưu tiên quản trị để đưa vào Charter. |
+| 3 | vox304 | Võ Công Minh | | **Lab A** · chạy script và đối chiếu số liệu, tổng hợp 7 mục `datasheet.md`, ghi kết luận đã thống nhất và cập nhật Y5–Y6 trong `yeu-cau-kiem-duoc.csv`. **Lab B** · bàn giao số liệu DriverFast cho sổ rủi ro, tổng hợp ghi chép trong `lab-7.md` và chạy kiểm tra cuối. **Capstone** · chuẩn bị phần quy tắc duyệt datasheet và yêu cầu kiểm được để đưa vào Charter. |
 
 ## Vai trong ba chu trình và Lab 7
 
@@ -35,7 +35,14 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @congcoderht
+- Việc đã làm:
+- Điều học được:
 
+### @thangdktd
+- Việc đã làm:
+- Điều học được:
+
+### @vox304
 - Việc đã làm:
 - Điều học được:
