@@ -19,12 +19,14 @@
   
 ## 3. Thu thập
 - Từng nguồn được thu thập thế nào, mục đích ban đầu là gì, có sự đồng ý cho việc huấn luyện không?
-  | Nguồn | Số hồ sơ | Cách thu thập | Mục đích ban đầu | Đồng ý huấn luyện |
+
+| Nguồn | Số hồ sơ | Cách thu thập | Mục đích ban đầu | Đồng ý huấn luyện |
 |---|---:|---|---|---|
 | S1A_APP | 900 | Ứng viên tự nộp qua app năm 2023–2024 | Xét tuyển tài xế | Không có đồng ý riêng |
 | S1B_APP | 1.000 | Ứng viên tự nộp qua app năm 2025–2026 | Xét tuyển tài xế | Có đồng ý sử dụng hồ sơ đã ẩn tên để huấn luyện |
 | S2_MOI_GIOI | 450 | Mua từ công ty môi giới với giá 120 triệu đồng | Không rõ | Không có bằng chứng |
 | S3_DOI_TAC | 250 | Chuyển giao khi sáp nhập hãng taxi năm 2023 | Vận hành đội xe | Không |
+
 - Nguồn nào bị loại, vì sao?
   S1A_APP: Loại vì chưa có căn cứ sử dụng dữ liệu cho mục đích huấn luyện.
   S2_MOI_GIOI: Loại vì không có bằng chứng đồng ý, tiêu chí gán nhãn chưa được xác minh.
@@ -36,6 +38,7 @@
 - Nhóm đã lọc bỏ những dòng nào (ví dụ hồ sơ đã phản đối), bỏ cột nào? Loại 1.600 hồ sơ thuộc ba nguồn không đủ điều kiện và 23 hồ sơ phản đối huấn luyện, còn 977 hồ sơ.
 
 Theo phương án phân loại thuộc tính đã đề xuất:
+
 | Quyết định | Cột |
 |---|---|
 | `KHOA` | `ma_ho_so` |
