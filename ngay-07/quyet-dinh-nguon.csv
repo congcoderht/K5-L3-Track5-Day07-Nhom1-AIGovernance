@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"Hồ sơ được thu để xét tuyển. Điều khoản “cải thiện dịch vụ” chưa ghi rõ mục đích huấn luyện và nguồn chưa có bằng chứng đồng ý riêng cho mục đích này. Nhãn do nhân viên tuyển dụng CaseCo gán.",,"Xem xét lại khi có căn cứ được xác nhận cho mục đích huấn luyện."
+S1B_APP,DUNG_CO_DIEU_KIEN,"Ứng viên chủ động chọn ô đồng ý dùng hồ sơ đã ẩn tên để cải thiện tuyển dụng và huấn luyện mô hình. Bản xuất chỉ gồm hồ sơ đã chọn đồng ý. Nhãn là quyết định của nhân viên tuyển dụng CaseCo.",phan_doi_huan_luyen=co,"Loại hồ sơ có cờ phản đối trước khi tạo tập huấn luyện. Xác nhận hồ sơ đã được ẩn tên theo nội dung đồng ý trước khi dùng."
+S2_MOI_GIOI,LOAI,"Hóa đơn xác nhận giao dịch mua. Mục đích thu thập ban đầu chưa rõ và chưa có bằng chứng đồng ý cho huấn luyện. Bên môi giới tự gán nhãn đạt hoặc không đạt theo tiêu chí chưa được xác minh.",,"Yêu cầu bên môi giới cung cấp bằng chứng về phạm vi sử dụng và tiêu chí gán nhãn nếu xem xét lại."
+S3_DOI_TAC,LOAI,"Hồ sơ được chuyển giao để vận hành đội xe. Hợp đồng chưa ghi mục đích huấn luyện và dữ liệu nguồn ghi nhận chưa có đồng ý cho mục đích này. Quyết định tuyển của hãng cũ dùng tiêu chí khác CaseCo.",,"Đối chiếu phạm vi hợp đồng và tiêu chí gán nhãn nếu xem xét lại."
