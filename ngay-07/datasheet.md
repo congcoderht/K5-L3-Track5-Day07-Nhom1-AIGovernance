@@ -18,16 +18,41 @@
 - Có cột nào nhận diện được người, hay đoán được thuộc tính nhạy cảm (biến đại diện)? Có. Cột ho_ten nhận diện trực tiếp ứng viên; ma_ho_so có thể nhận diện gián tiếp thông qua liên kết với dữ liệu gốc. Cột gioi_tinh, tuoi và hon_nhan chứa thông tin cá nhân cần được kiểm soát khi sử dụng.
   
 ## 3. Thu thập
-- Từng nguồn được thu thập thế nào, mục đích ban đầu là gì, có sự đồng ý cho việc huấn luyện không? …
-- Nguồn nào bị loại, vì sao? …
+- Từng nguồn được thu thập thế nào, mục đích ban đầu là gì, có sự đồng ý cho việc huấn luyện không?
+  | Nguồn | Số hồ sơ | Cách thu thập | Mục đích ban đầu | Đồng ý huấn luyện |
+|---|---:|---|---|---|
+| S1A_APP | 900 | Ứng viên tự nộp qua app năm 2023–2024 | Xét tuyển tài xế | Không có đồng ý riêng |
+| S1B_APP | 1.000 | Ứng viên tự nộp qua app năm 2025–2026 | Xét tuyển tài xế | Có đồng ý sử dụng hồ sơ đã ẩn tên để huấn luyện |
+| S2_MOI_GIOI | 450 | Mua từ công ty môi giới với giá 120 triệu đồng | Không rõ | Không có bằng chứng |
+| S3_DOI_TAC | 250 | Chuyển giao khi sáp nhập hãng taxi năm 2023 | Vận hành đội xe | Không |
+- Nguồn nào bị loại, vì sao?
+  S1A_APP: Loại vì chưa có căn cứ sử dụng dữ liệu cho mục đích huấn luyện.
+  S2_MOI_GIOI: Loại vì không có bằng chứng đồng ý, tiêu chí gán nhãn chưa được xác minh.
+  S3_DOI_TAC: Loại vì mục đích chuyển giao là vận hành đội xe, không bao gồm huấn luyện; tiêu chí xét tuyển khác CaseCo.
+  S1B_APP: Giữ có điều kiện, loại 23 hồ sơ phản đối huấn luyện và thực hiện ẩn tên trước khi sử dụng.
 
 ## 4. Tiền xử lý và gán nhãn
-- Nhãn `ket_qua` do ai gán, theo tiêu chí gì? Nhãn có thể mang thiên lệch nào của người gán? …
-- Nhóm đã lọc bỏ những dòng nào (ví dụ hồ sơ đã phản đối), bỏ cột nào? …
+- Nhãn `ket_qua` do ai gán, theo tiêu chí gì? Nhãn có thể mang thiên lệch nào của người gán? Nhãn do nhân viên tuyển dụng CaseCo gán thông qua quyết định duyệt hoặc từ chối hồ sơ trong quá khứ. Tiêu chí gán nhãn chi tiết chưa được cung cấp; kết quả thống kê cho thấy dấu hiệu thiên lệch theo độ tuổi và khu vực, với tỷ số tỷ lệ duyệt lần lượt là 0,77 và 0,66 mặc dù điểm test không chênh lệch đáng kể.
+- Nhóm đã lọc bỏ những dòng nào (ví dụ hồ sơ đã phản đối), bỏ cột nào? Loại 1.600 hồ sơ thuộc ba nguồn không đủ điều kiện và 23 hồ sơ phản đối huấn luyện, còn 977 hồ sơ.
+
+Theo phương án phân loại thuộc tính đã đề xuất:
+| Quyết định | Cột |
+|---|---|
+| `KHOA` | `ma_ho_so` |
+| `NHAN` | `ket_qua` |
+| `DAC_TRUNG` | `loai_xe`, `so_vi_pham`, `diem_bai_test` |
+| `KIEM_DINH` | `tuoi`, `gioi_tinh`, `khu_vuc`, `nam_kinh_nghiem` |
+| `BO` | `nguon`, `nam`, `ho_ten`, `thiet_bi`, `hon_nhan`, `phan_doi_huan_luyen` |
+
+Không đưa khóa định danh, thuộc tính kiểm định hoặc các cột đã loại vào đầu vào mô hình. Thông tin nguồn và quyền phản đối vẫn được quản lý riêng để phục vụ truy xuất và tuân thủ.
 
 ## 5. Mục đích sử dụng
-- Được dùng cho việc gì? …
-- Không được dùng cho việc gì? (ít nhất 2 điều) …
+- Được dùng cho việc gì? Sử dụng để huấn luyện, kiểm định và đánh giá mô hình DriverFast nhằm hỗ trợ nhân viên tuyển dụng xét duyệt hồ sơ tài xế, rút ngắn thời gian xử lý từ 5 ngày xuống 1 ngày. Kết quả mô hình chỉ mang tính khuyến nghị, quyết định cuối cùng thuộc về người có thẩm quyền.
+- Không được dùng cho việc gì? (ít nhất 2 điều)
+  Không sử dụng để quảng cáo, tiếp thị hoặc bán dữ liệu cá nhân cho bên thứ ba.
+  Không sử dụng để huấn luyện các mô hình AI khác ngoài mục đích đã được ứng viên đồng ý.
+  Không sử dụng để tự động từ chối ứng viên mà không có sự xem xét của con người.
+  Không sử dụng để phân biệt đối xử theo giới tính, tuổi, khu vực hoặc tình trạng hôn nhân.
 
 ## 6. Phân phối
 - Ai được truy cập tập này, ở dạng nào (dùng ma trận truy cập Ngày 5)? Có chia sẻ ra ngoài CaseCo không? …
