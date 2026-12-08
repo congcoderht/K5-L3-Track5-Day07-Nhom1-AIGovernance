@@ -36,8 +36,8 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
 ### @congcoderht
-- Việc đã làm:
-- Điều học được:
+- **Việc đã làm** — Rà 4 nguồn dữ liệu DriverFast và ghi căn cứ cho từng quyết định. Sau khi loại 23 hồ sơ đã phản đối ở `S1B_APP`, mình đối chiếu kết quả còn 977 hồ sơ và dùng số liệu Lab A để lập sổ rủi ro.
+- **Điều học được** — Cần kiểm tra quyền sử dụng dữ liệu theo đúng mục đích huấn luyện và theo từng hồ sơ. Với `S1B_APP`, ô đồng ý riêng là căn cứ để xem xét nguồn, còn cờ phản đối quyết định hồ sơ nào phải loại trước khi huấn luyện.
 
 ### @thangdktd
 - Việc đã làm: Phân tích dữ liệu DriverFast, đánh giá tính đại diện, thiên lệch nhãn và biến đại diện bằng Cramér’s V; tham gia hoàn thiện Datasheet, phân loại thuộc tính, danh mục AI và nhận diện Shadow AI.
