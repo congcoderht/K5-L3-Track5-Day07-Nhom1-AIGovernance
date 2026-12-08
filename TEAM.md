@@ -40,8 +40,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Điều học được:
 
 ### @thangdktd
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phân tích dữ liệu DriverFast, đánh giá tính đại diện, thiên lệch nhãn và biến đại diện bằng Cramér’s V; tham gia hoàn thiện Datasheet, phân loại thuộc tính, danh mục AI và nhận diện Shadow AI.
+- Điều học được: Quản trị AI cần thực hiện xuyên suốt vòng đời, từ nguồn dữ liệu, quyền sử dụng, chất lượng nhãn đến kiểm định mô hình. Hiểu cách chuyển nguyên tắc công bằng thành yêu cầu đo được và phân biệt mức rủi ro theo pháp luật với mức tác động nội bộ của hệ thống AI.
 
 ### @vox304
 - Việc đã làm:
